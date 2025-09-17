@@ -134,7 +134,7 @@ const createInitialGameState = () => ({
 const normalizeWord = (word) => {
     if (!word) return '';
     return word.trim()
-        .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g, "")
+        .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()'"]/g, "")
         .toLocaleLowerCase('tr-TR');
 };
 
